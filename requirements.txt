@@ -1,0 +1,28 @@
+# Core
+pandas>=2.0.0
+openpyxl>=3.1.0
+flask>=3.0.0
+flask-cors>=4.0.0
+python-dotenv>=1.0.0
+
+# LLM client (Ollama API calls)
+requests>=2.28.0
+
+# AI Provider: Google Gemini (optional - uncomment to use)
+# google-genai>=0.2.0
+
+# AI Provider: OpenAI (optional - uncomment to use)
+# openai>=1.0.0
+
+# AI Provider: Anthropic (optional - uncomment to use)
+# anthropic>=0.18.0
+
+# Production server (auto-selects by OS)
+gunicorn>=21.0.0; sys_platform != 'win32'
+waitress>=3.0.0; sys_platform == 'win32'
+
+# Rate limiting
+flask-limiter>=3.0.0
+
+# Security
+bleach>=6.0.0
